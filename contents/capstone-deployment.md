@@ -1,6 +1,6 @@
 ---
-title: "Taking Our Capstone from Localhost to Live Test"
-slug: capstone-deployment-2
+title: "Taking Our Capstone from Localhost to Live"
+slug: capstone-deployment
 milestone: 4th-year
 date: 2025-10-22
 summary: Stress-testing, user acceptance testing, and the nerves of a live project demo.
