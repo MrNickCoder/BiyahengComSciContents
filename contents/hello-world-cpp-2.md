@@ -9,7 +9,7 @@ tags:
   - Java
 ---
 
-Walking into my first Computer Science laboratory, I thought coding looked like fast-scrolling green text from movies. Instead, it started with flowcharts, pseudocode, and a single missing semicolon breaking a tiny C++ program.
+Walking into my first Computer Science laboratory, I thought coding looked like fast-scrolling green text from movies. Instead, it started with flowcharts, pseudocode, and a single missing semicolon breaking a tiny Java program.
 
 Our first project was a console-based sari-sari store inventory and receipt calculator. Drawing the logic on paper before touching the keyboard changed everything.
 
