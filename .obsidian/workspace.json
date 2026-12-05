@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "contents/1st-hello-world.md",
+                "file": "contents/2nd-2-esports-team.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "1st-hello-world"
+              "title": "2nd-2-esports-team"
             }
           }
         ]
@@ -190,23 +190,23 @@
   },
   "active": "5ab06c4175d48440",
   "lastOpenFiles": [
-    "contents/2nd-esports.md",
-    "contents/2nd-pugad-lawin.md",
+    "contents/2nd-1-logic-set-theory.md",
+    "contents/1st-1-hello-world.md",
+    "contents/3rd-1-pokemon-nfa.md",
+    "contents/final-reflection.md",
+    "contents/ojt-dashboard.md",
+    "contents/4th-1-thesis-kickoff.md",
+    "contents/2nd-2-esports-team.md",
+    "contents/ojt-wrap-up.md",
+    "contents/ojt-first-pr.md",
     "images/esports.jpg",
     "images/poster.jpg",
     "images/pokemon.png",
     "images/raven-design.jpg",
     "images/text-effects.jpg",
-    "contents/final-reflection.md",
-    "contents/ojt-wrap-up.md",
-    "contents/ojt-first-pr.md",
-    "contents/ojt-dashboard.md",
-    "contents/4th-thesis-1-kickoff.md",
     "contents/team-software.md",
     "contents/capstone-deployment.md",
     "contents/discrete-math.md",
-    "contents/3rd-pokemon-nfa.md",
-    "contents/1st-hello-world.md",
     "contents/discrete-no-2.md",
     "contents/hello-world-cpp.md",
     "contents/hello-world-cpp-2.md",

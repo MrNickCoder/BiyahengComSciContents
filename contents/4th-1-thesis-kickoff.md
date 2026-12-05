@@ -1,6 +1,6 @@
 ---
 title: "Locked In: Kicking Off Thesis 1 with AI, Computer Vision, and RF Tech"
-slug: 4th-thesis-1-kickoff
+slug: 4th-thesis-kickoff
 milestone: 4th-year
 date: 2026-11-20
 summary: Finalizing our capstone topic on non-invasive heritage artifact monitoring.
