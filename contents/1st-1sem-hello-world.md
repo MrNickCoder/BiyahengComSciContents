@@ -1,6 +1,6 @@
 ---
 title: Hello, World! Learning to Code in Java with CC101
-slug: 1st-hello-world
+slug: 1st-1sem-hello-world
 milestone: 1st-year
 date: 2023-10-15
 summary: Taking first steps into computer programming, problem-solving logic, and writing Java code.

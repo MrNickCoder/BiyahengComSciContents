@@ -1,6 +1,6 @@
 ---
 title: "Truth Tables and Venn Diagrams: Mastering Logic and Set Theory"
-slug: 2nd-logic-set-theory
+slug: 2nd-1sem-logic-set-theory
 milestone: 2nd-year
 date: 2024-10-21
 summary: Exploring propositional logic, truth tables, and set theory fundamentals.

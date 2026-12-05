@@ -1,6 +1,6 @@
 ---
 title: "Pixels, Layers, and Hype: Designing an Esports Team"
-slug: 2nd-esports-team
+slug: 2nd-2sem-esports-team
 milestone: 2nd-year
 date: 2025-06-24
 summary: Learning photo manipulation, compositing, and graphic design fundamentals by creating a custom Esports team banner.

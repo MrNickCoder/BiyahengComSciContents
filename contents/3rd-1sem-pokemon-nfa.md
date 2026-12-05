@@ -1,6 +1,6 @@
 ---
 title: "Gotta Catch 'Em All in Automata: Modeling Pokémon Battles as an NFA"
-slug: 3rd-pokemon-nfa
+slug: 3rd-1sem-pokemon-nfa
 milestone: 3rd-year
 date: 2025-11-15
 summary: Translating classic turn-based Pokémon battle mechanics into a Non-deterministic Finite Automaton.
