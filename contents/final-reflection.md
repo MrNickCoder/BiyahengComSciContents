@@ -1,7 +1,7 @@
 ---
 title: "From 'Hello, World!' to Production Servers: Looking Back on My Four-Year CS Journey"
 slug: final-reflection
-milestone: final-reflection
+milestone: reflection
 date: 2026-12-08
 summary: A full-circle reflection tracing my growth from writing my first lines of Java in 1st year to surviving OJT server crashes and building an AI-powered capstone in 4th year.
 tags:

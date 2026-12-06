@@ -10,9 +10,10 @@ tags:
   - Automata Theory
   - NFA
   - Formal Languages
+coverImage: /images/pokemon-battle.jpg
 ---
 
-![Original Pokémon Battle NFA State Diagram](/images/3rd-al102-pokemon-nfa-original.png)
+![Pokemon Battle Screen](/images/pokemon-battle.jpg)
 
 In **AL102 (Automata Theory and Formal Languages)**, one of the best ways to truly grasp state transitions and non-determinism is to model systems we already love. Instead of abstract $q_0$ and $q_1$ textbook examples, I modeled a classic turn-based **Pokémon battle loop** as a **Non-deterministic Finite Automaton (NFA)**.
 

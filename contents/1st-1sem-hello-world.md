@@ -9,9 +9,10 @@ subjects:
 tags:
   - Computer Programming
   - Java
+coverImage: /images/java.jpg
 ---
 
-![First Java Program Running in the Console](/images/1st-cc101-java-helloworld.png)
+![Java Programming Language](/images/java.jpg)
 
 Every developer remembers their very first programming class. For me, **CC101 (Computer Programming)** was where abstract ideas about computers started turning into actual instructions I could write, compile, and run. Guided by our professor, this course introduced me to the fundamentals of computer programming and the **Java** language.
 
@@ -24,7 +25,38 @@ Before worrying about complex syntax, CC101 focused on how to break down a probl
 * **Input & Output:** Reading user input and printing clear feedback to the console.
 
 ```java
+import java.util.Scanner;
 
+public class FindMinMax {
+	public static void main(String[] args) {
+		Scanner scan = new Scanner(System.in);
+		System.out.println("Enter the number of elements: ");
+		int count = scan.nextInt();
+		
+		int[] list = new int[count];
+		
+		System.out.println("Enter the elements: ");
+		for (int i = 0; i < count; i++) {
+			list[i] = scan.nextInt();
+		}
+		
+		int[] MinMax = GetMinMax(list);
+		System.out.println("Min: " + MinMax[0]);
+		System.out.println("Max: " + MinMax[1]);
+	}
+	
+	public static int[] GetMinMax(int[] list) {
+		int min = list[0];
+		int max = list[0];
+		
+		for (int num : list) {
+			if (num < min) { min = num; }
+			if (num > max) { max = num; }
+		}
+		
+		return new int[] { min, max };
+	}
+}
 ```
 
 ### First Encounters with Java and Debugging
