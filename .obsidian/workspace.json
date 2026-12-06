@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "contents/4th-1sem-thesis-kickoff.md",
+                "file": "contents/final-reflection.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "4th-1sem-thesis-kickoff"
+              "title": "final-reflection"
             }
           }
         ]
@@ -190,15 +190,17 @@
   },
   "active": "5ab06c4175d48440",
   "lastOpenFiles": [
-    "contents/3rd-1sem-pokemon-nfa.md",
-    "contents/4th-1sem-thesis-kickoff.md",
+    "contents/ojt-final-week-architecture.md",
+    "contents/ojt-first-pr.md",
+    "contents/ojt-mid-server-recovery.md",
     "contents/final-reflection.md",
-    "contents/1st-1sem-hello-world.md",
+    "contents/ojt-early-infrastructure.md",
+    "contents/ojt-dashboard.md",
+    "contents/4th-1sem-thesis-kickoff.md",
+    "contents/3rd-1sem-pokemon-nfa.md",
     "contents/2nd-1sem-logic-set-theory.md",
     "contents/2nd-2sem-esports-team.md",
-    "contents/ojt-dashboard.md",
-    "contents/ojt-wrap-up.md",
-    "contents/ojt-first-pr.md",
+    "contents/1st-1sem-hello-world.md",
     "images/esports.jpg",
     "images/text-effects.jpg",
     "images/thesis-1-defended.jpg",
@@ -210,7 +212,6 @@
     "contents/discrete-math.md",
     "contents/discrete-no-2.md",
     "contents/hello-world-cpp.md",
-    "contents/hello-world-cpp-2.md",
-    "contents/Untitled.md"
+    "contents/hello-world-cpp-2.md"
   ]
 }

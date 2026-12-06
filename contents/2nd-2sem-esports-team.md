@@ -9,6 +9,7 @@ subjects:
 tags:
   - Graphic Design
   - Photo Editing
+coverImage: /images/text-effects.jpg
 ---
 
 ![Final Esports Team Cover Banner Design](/images/esports.jpg)
