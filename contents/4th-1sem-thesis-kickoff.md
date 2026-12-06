@@ -5,14 +5,15 @@ milestone: 4th-year
 date: 2026-11-20
 summary: Finalizing our capstone topic on non-invasive heritage artifact monitoring.
 subjects:
-  - Thesis 1
+  - TH101
 tags:
   - Capstone
   - Thesis
   - Title Defense
+coverImage: /images/raven-design.jpg
 ---
 
-![System Concept Diagram for Heritage Artifact Monitoring](/images/4th-thesis-1-kickoff-diagram.png)
+![Thesis Group Image After Defense](/images/thesis-1-defended.jpg)
 
 Getting a capstone title approved is always one of the biggest hurdles of senior year. After rounds of brainstorming, scoping, and technical revisions, our team officially locked in our Thesis 1 focus: **"Development of an AI-Based Prototype for Heritage Artifact Damage Progression Monitoring using Computer Vision & RF-Technology."**
 

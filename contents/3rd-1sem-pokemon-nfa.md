@@ -72,3 +72,4 @@ stateDiagram-v2
     %% Enemy Faint Recovery
     EnemyFaint --> PokemonSwitch : Switch
     EnemyFaint --> [*]
+```

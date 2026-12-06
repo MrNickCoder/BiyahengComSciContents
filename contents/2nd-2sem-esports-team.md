@@ -23,7 +23,7 @@ Building a high-impact graphic from raw assets required mastering non-destructiv
 * **Blending Modes & Textures:** Layering smoke, sparks, lens flares, and grunge textures to create depth and competitive energy.
 * **Typography & Branding:** Pairing bold, aggressive display fonts with team logos and social handles while maintaining clear readability.
 
-![Before and After Layer Composition Breakdown](/images/2nd-gv101-esports-cover-layers.png)
+![Surname Text Effects Design](/images/text-effects.jpg)
 
 ### Bringing the Esports Team Cover Together
 The main challenge wasn't just making individual effects look cool—it was balancing composition so the roster stayed the focal point without the background feeling cluttered. Adjusting contrast, focal glow, and framing turned a collection of separate cutouts into a cohesive promotional banner ready for tournament announcements.
