@@ -8,7 +8,7 @@ tags:
   - Reflection
   - Computer Science
   - Milestone
-coverImage: /images/biyahen-comscie.jpg
+coverImage: /images/biyaheng-comscie.jpg
 ---
 
 ![Biyaheng ComSci Homepage](/images/biyaheng-comscie.jpg)
