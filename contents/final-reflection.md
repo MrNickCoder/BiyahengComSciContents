@@ -8,11 +8,12 @@ tags:
   - Reflection
   - Computer Science
   - Milestone
+coverImage: /images/biyahen-comscie.jpg
 ---
 
-![Four-Year Computer Science Journey Timeline Infographic](/images/4th-final-journey-timeline.png)
+![Biyaheng ComSci Homepage](/images/biyaheng-comscie.jpg)
 
-Looking back at where everything started versus where I stand today, the biggest shift wasn't just the tools I learned—it was how I learned to think, troubleshoot, and build systems that survive outside a classroom. Following the timeline from **1st Year** all the way through **Summer OJT** and **4th Year**, every phase laid a specific brick for the next.
+Sitting right in the middle of **4th-year, 1st-semester finals**, it is easy to get tunnel vision on exams and deadlines. With one final semester still ahead before graduation, this feels like the right moment to pause, take stock of everything from **1st Year** through **Summer OJT**, and look ahead at what still needs to be built before the finish line.
 
 ### 1st Year: Learning the Language of Logic
 Everything started with **CC101** and staring at a blank editor trying to get basic **Java** programs to compile. At the time, loops, conditionals, and syntax errors felt like massive hurdles. Looking back, that first year wasn't really about memorizing Java—it was about learning how to break messy problems down into step-by-step instructions and developing the patience to debug without giving up.
@@ -26,7 +27,7 @@ Second year pushed me in two completely different—yet surprisingly complementa
 ### 3rd Year: Seeing Systems Beneath the Surface
 By **3rd Year**, courses like **AL102 (Automata Theory)** changed how I looked at software entirely. Modeling something as familiar as a Pokémon battle as a **Non-deterministic Finite Automaton (NFA)** showed me that state machines, transitions, and edge cases govern everything from game engines to network protocols. Theory stopped feeling abstract and started feeling like a blueprint.
 
-![From OJT Server Racks to Capstone Prototype Development](/images/4th-final-ojt-to-capstone.png)
+![System Admin Wannabe](/images/sysadmin.jpg)
 
 ### Summer OJT: Baptism by Fire in Production
 Nothing bridges theory and reality faster than real infrastructure under load. My **Summer OJT** took me from digitizing physical receipts onto a self-hosted **Nextcloud NAS** and working on **diskless Linux terminals**, straight into rebuilding a crashed diskless boot server, configuring static IPs, and living inside the Linux CLI. By the final week—implementing **centralized monitoring**, **Docker container orchestration**, **microservice mini servers**, and a **self-hosted email server**—I realized I wasn't just writing code anymore; I was architecting and maintaining live systems.

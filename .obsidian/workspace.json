@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "contents/ojt-mid-server-recovery.md",
+                "file": "contents/final-reflection.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ojt-mid-server-recovery"
+              "title": "final-reflection"
             }
           }
         ]
@@ -190,15 +190,17 @@
   },
   "active": "49177d15e8d1ce8f",
   "lastOpenFiles": [
-    "contents/ojt-final-week-architecture.md",
     "contents/ojt-early-infrastructure.md",
+    "images/sysadmin.jpg",
     "contents/final-reflection.md",
+    "images/biyaheng-comscie.jpg",
+    "contents/ojt-mid-server-recovery.md",
+    "contents/ojt-final-week-architecture.md",
     "contents/4th-1sem-thesis-kickoff.md",
     "contents/3rd-1sem-pokemon-nfa.md",
     "contents/1st-1sem-hello-world.md",
     "contents/2nd-1sem-logic-set-theory.md",
     "contents/2nd-2sem-esports-team.md",
-    "contents/ojt-mid-server-recovery.md",
     "images/mail-system.jpg",
     "images/propositional-logic.webp",
     "images/set-theory.webp",
@@ -209,8 +211,6 @@
     "images/nextcloud.webp",
     "CONTENT_GUIDE.md",
     "images/pokemon-battle.jpg",
-    "images/java.jpg",
-    "images/poster.jpg",
     "contents/ojt-first-pr.md",
     "contents/ojt-dashboard.md",
     "contents/team-software.md",
