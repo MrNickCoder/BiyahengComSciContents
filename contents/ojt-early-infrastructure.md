@@ -12,9 +12,10 @@ tags:
   - NAS
   - Linux
   - Diskless Setup
+coverImage: /images/nextcloud.webp
 ---
 
-![Nextcloud NAS Dashboard and Digitized Receipt Archive](/images/4th-ojt-early-nextcloud-nas.png)
+![Nextcloud Dashboard](/images/nextcloud.webp)
 
 Starting my **On-the-Job Training (OJT)** immediately threw me into real-world IT operations and open-source infrastructure. Instead of sitting on the sidelines, my early weeks focused on streamlining physical document workflows and getting hands-on with an all-Linux, diskless workstation environment.
 
@@ -25,7 +26,7 @@ One of my first assignments was helping transition physical paper receipts into 
 * **Self-Hosted Control:** Leveraging Nextcloud to keep sensitive financial records on-premises with role-based access permissions and automated sync.
 * **Paperless Workflow:** Reducing clutter and retrieval time by ensuring every transaction had a verifiable digital backup accessible across departments.
 
-![Diskless Linux Terminal Lab Setup](/images/4th-ojt-early-diskless-linux.png)
+![Diskless Linux Terminal](/images/lubuntu.png)
 
 ### Working on a Diskless Linux Infrastructure
 What stood out most about the office environment was its workstation architecture. Every terminal runs **Linux** in a **diskless setup**—meaning the client machines boot directly over the network without local hard drives storing the operating system:

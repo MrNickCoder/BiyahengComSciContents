@@ -8,9 +8,6 @@ tags:
   - Reflection
   - Computer Science
   - Milestone
-  - OJT
-  - Capstone
-  - 4th Year
 ---
 
 ![Four-Year Computer Science Journey Timeline Infographic](/images/4th-final-journey-timeline.png)

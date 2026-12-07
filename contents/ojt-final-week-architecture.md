@@ -12,9 +12,10 @@ tags:
   - Centralized Monitoring
   - Mail Server
   - DevOps
+coverImage: /images/central-controller.jpg
 ---
 
-![Centralized Monitoring Dashboard and Container Health Metrics](/images/4th-ojt-final-centralized-monitoring.png)
+![Centralized Monitoring Dashboard](/images/central-controller.jpg)
 
 For the final week of my **On-the-Job Training (OJT)**, the focus shifted from keeping the lights on to building resilient, production-grade infrastructure. Rather than leaving behind isolated scripts and single-point-of-failure setups, we spent the last stretch modernizing the stack with **centralized monitoring**, **Docker container orchestration**, **microservice mini servers**, and a fully self-hosted **email server**.
 
@@ -27,7 +28,7 @@ To keep internal tools modular and easy to maintain after my handover, we standa
 * **Docker Container Orchestration:** Migrated standalone applications into orchestrated Docker stacks, ensuring reproducible builds, clean network isolation, and automatic service restarts.
 * **Mini Servers for Microservices:** Deployed dedicated mini servers to distribute lightweight microservices across separate nodes, reducing resource contention on the main host and improving overall fault tolerance.
 
-![Mini Server Cluster and Self-Hosted Email Architecture](/images/4th-ojt-final-microservices-mail.png)
+![Self-Hosted Email Architecture](/images/mail-system.jpg)
 
 ### Running Our Own Email Server
 Capping off the infrastructure upgrade, we configured and deployed our **own self-hosted email server**. Managing DNS records (`MX`, `SPF`, `DKIM`, `DMARC`), mail routing, and secure client access in-house gave the organization complete ownership over internal and external communications without relying on external mail providers.

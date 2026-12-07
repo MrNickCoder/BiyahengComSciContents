@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "01f03cb6e9cedda3",
+        "id": "f37297f2f49b97ef",
         "type": "tabs",
         "children": [
           {
-            "id": "cbd9f516888bf83e",
+            "id": "49177d15e8d1ce8f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "contents/final-reflection.md",
+                "file": "contents/ojt-mid-server-recovery.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "final-reflection"
+              "title": "ojt-mid-server-recovery"
             }
           }
         ]
@@ -188,28 +188,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "cbd9f516888bf83e",
+  "active": "49177d15e8d1ce8f",
   "lastOpenFiles": [
-    "CONTENT_GUIDE.md",
-    "contents/final-reflection.md",
-    "contents/ojt-mid-server-recovery.md",
     "contents/ojt-final-week-architecture.md",
     "contents/ojt-early-infrastructure.md",
+    "contents/final-reflection.md",
+    "contents/4th-1sem-thesis-kickoff.md",
+    "contents/3rd-1sem-pokemon-nfa.md",
     "contents/1st-1sem-hello-world.md",
     "contents/2nd-1sem-logic-set-theory.md",
     "contents/2nd-2sem-esports-team.md",
-    "contents/3rd-1sem-pokemon-nfa.md",
+    "contents/ojt-mid-server-recovery.md",
+    "images/mail-system.jpg",
+    "images/propositional-logic.webp",
+    "images/set-theory.webp",
+    "images/central-controller.md",
+    "images/central-controller.jpg",
+    "images/arcane.jpg",
+    "images/lubuntu.png",
+    "images/nextcloud.webp",
+    "CONTENT_GUIDE.md",
     "images/pokemon-battle.jpg",
     "images/java.jpg",
     "images/poster.jpg",
-    "images/esports.jpg",
-    "images/raven-design.jpg",
-    "images/text-effects.jpg",
-    "images/thesis-1-defended.jpg",
-    "images/pokemon.png",
     "contents/ojt-first-pr.md",
     "contents/ojt-dashboard.md",
-    "contents/4th-1sem-thesis-kickoff.md",
     "contents/team-software.md",
     "contents/capstone-deployment.md",
     "contents/discrete-math.md",

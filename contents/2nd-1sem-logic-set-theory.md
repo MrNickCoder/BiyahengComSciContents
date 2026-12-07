@@ -10,9 +10,10 @@ tags:
   - Discrete Structures
   - Propositional Logic
   - Set Theory
+coverImage: /images/set-theory.webp
 ---
 
-![Truth Table and Logical Equivalence Worksheet](/images/2nd-ds101-logic-truth-tables.png)
+![Propositional Logic Table](/images/propositional-logic.webp)
 
 In my second year, **DS101 (Discrete Structures)** bridged the gap between pure mathematics and how computers actually reason. Focusing on **Logic & Propositions** alongside **Set Theory**, this course trained me to evaluate statements rigorously and structure data mathematically.
 
@@ -23,7 +24,7 @@ At the core of every conditional statement in code is formal logic. DS101 broke 
 * **Truth Tables:** Mapping out every possible truth value combination to verify tautologies, contradictions, and logical equivalences like De Morgan's Laws.
 * **Valid Arguments:** Using rules of inference to prove conclusions step by step without relying on intuition.
 
-![Venn Diagram Illustrating Set Operations](/images/2nd-ds101-set-theory-venn.png)
+![Venn Diagram Illustrating Set Operations](/images/set-theory.webp)
 
 ### Set Theory & Data Relationships
 Moving from logic into **Set Theory** provided the mathematical foundation behind database queries, arrays, and collections:
